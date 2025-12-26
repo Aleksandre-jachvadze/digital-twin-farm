@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Twin Farm</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>⚙ DIGITAL TWIN FARM</h1>
+
+<div id="panel">
+    <div>DAY <span id="day">0</span></div>
+    <div>WEATHER <span id="weather">---</span></div>
+    <div>ANIMALS <span id="animals">0</span></div>
+    <div>BALANCE $<span id="balance">1000</span></div>
+</div>
+
+<div class="controls">
+    <button onclick="runSimulation()">▶ RUN DAY</button>
+    <button onclick="addAnimal()">➕ ADD COW</button>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
+<button onclick="feedAll()">🍽 FEED ALL</button>
+<button onclick="triggerEvent()">🎲 RANDOM EVENT</button>
+<div id="event-message"></div>
+<div id="balance-bar-container">
+    <div id="balance-bar"></div>
+</div>
+<button onclick="showHealth()">💖 HEALTH STATS</button>
+<div id="health-message"></div>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Digital Twin Farm</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>⚙ DIGITAL TWIN FARM</h1>
+
+<div id="panel">
+    <div>DAY <span id="day">0</span></div>
+    <div>WEATHER <span id="weather">---</span></div>
+    <div>ANIMALS <span id="animals">0</span></div>
+    <div>BALANCE $<span id="balance">1000</span></div>
+</div>
+
+<div class="controls">
+    <button onclick="runSimulation()">▶ RUN DAY</button>
+    <button onclick="addAnimal()">➕ ADD COW</button>
+    <button onclick="feedAll()">🍽 FEED ALL</button>
+    <button onclick="triggerEvent()">🎲 RANDOM EVENT</button>
+</div>
+
+<div id="event-message" class="popup"></div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
